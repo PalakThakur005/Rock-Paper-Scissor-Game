@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+    text-align: center;
+    background-color: #081b31;
+    color: white;
+    padding: 14px 0;
+    }
+.choices{
+    display: flex;
+    margin-top: 40px;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.choice{
+    width: 18%;
+}
+.choice:hover{
+    cursor: pointer;
+     border-radius: 50%;
+    filter: drop-shadow(1px 1px 15px rgb(173, 173, 33));
+}
+.choice img{
+    width: 100%;
+     border-radius: 50%;
+
+}
+.score-board{
+    text-align: center;
+    margin-top: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+#user-score,#comp-score,#draw-score{
+    font-size: 40px;
+}
+
+#msg {
+    background-color: #081b31;
+    color: white;
+    font-size: 20px;
+    padding: 9px 21px;
+    border-radius: 8px;
+}
+#reset{
+    background-color: #081b31;
+    color: white;
+   border: navajowhite;
+    font-size: 20px;
+    padding: 9px 21px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+     margin-top: 30px;
+     text-align: center;
+}
+</style>
+<body>
+  <h1>Rock Paper Scissors Game</h1>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="/Rock-Paper-scissor/images/rock2.jpg">
+        </div>
+         <div class="choice" id="paper">
+            <img src="/Rock-Paper-scissor/images/paper2.jpg">
+        </div>
+         <div class="choice" id="scissors">
+            <img src="/Rock-Paper-scissor/images/scissor2.jpg">
+        </div>
+    </div>
+
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Computer</p>
+        </div>
+        <div class="score">
+            <p id="draw-score">0</p>
+            <p>Draw Matches</p>
+        </div>
+    </div>
+   <div class="main">
+    <div>
+        <p id="msg">Play your move!</p>
+    </div>
+<div >
+     <button id="reset">Reset</button>
+</div>
+</div>
+    <script src="rockPaper.js"></script>
+    
+  
+</body>
+</html>
